@@ -1,1 +1,2 @@
 # StudyGitHub
+See on minu GitHubi harjutusprojekt
